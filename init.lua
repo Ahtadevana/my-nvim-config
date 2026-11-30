@@ -9,6 +9,14 @@ vim.opt.relativenumber = true
 -- wrap
 vim.opt.wrap = false
 
+-- wrap only .md files
+vim.api.nvim_create_autocmd("FileType", {
+	pattern = "markdown",
+	callback = function()
+		vim.opt_local.wrap = true
+	end,
+})
+
 -- persistent undo
 vim.opt.undofile = true
 
