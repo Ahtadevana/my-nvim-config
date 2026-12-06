@@ -51,7 +51,7 @@ vim.api.nvim_create_autocmd("FileType", {
 })
 
 -- sign line column
-vim.opt.signcolumn = "yes:1"
+vim.opt.signcolumn = "yes:2"
 
 -- inline diagnostics
 --[[
