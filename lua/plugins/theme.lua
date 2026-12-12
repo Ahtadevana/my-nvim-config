@@ -43,6 +43,8 @@ return {
 			vim.cmd.colorscheme("catppuccin-mocha")
 		end,
 	},
+    ]]
+	--
 
 	--tsoding theme (tweaked types)
 	{
@@ -53,10 +55,21 @@ return {
 
 			local yellow = "#ffdd33"
 			for _, group in ipairs({
+				-- type
 				"Type",
 				"@type",
 				"@type.builtin",
 				"@type.definition",
+
+				--[[
+				-- function
+				"Function",
+				"@function",
+				"@function.call",
+				"@function.method",
+				"@function.method.call",
+                ]]
+				--
 
 				-- preprocessor directives
 				"@keyword.directive",
@@ -82,9 +95,8 @@ return {
 			end
 		end,
 	},
-    ]]
-	--
 
+	--[[
 	{
 		"pustota-theme/pustota.nvim",
 		version = "*",
@@ -95,6 +107,8 @@ return {
 			vim.cmd.colorscheme("pustota")
 		end,
 	},
+    ]]
+	--
 
 	{
 		"xiyaowong/transparent.nvim",
