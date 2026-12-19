@@ -45,9 +45,10 @@ Features added in this config are:
 - Discord rich presence - cord
 - Customizable statusline - lualine
 - Image rendering - snacks
-- Catppuccin colorscheme - catppuccin, gruber-darker inspired
+- Gruber-darker colorscheme - catppuccin, gruber-darker
 - italics (no ligatures)
 - Transparent background
+- Smear cursor
 
 ## Keymaps
 ### Vim Builtin:

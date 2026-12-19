@@ -46,7 +46,8 @@ return {
     ]]
 	--
 
-	--tsoding theme (tweaked types)
+	--[[
+    -- tsoding theme (tweaked types)
 	{
 		"ring0-rootkit/ring0-dark.nvim",
 		priority = 1000,
@@ -57,31 +58,26 @@ return {
 			for _, group in ipairs({
 				-- type
 				"Type",
+				"cType",
 				"@type",
 				"@type.builtin",
 				"@type.definition",
 
-				--[[
 				-- function
 				"Function",
 				"@function",
 				"@function.call",
 				"@function.method",
 				"@function.method.call",
-                ]]
-				--
 
 				-- preprocessor directives
 				"@keyword.directive",
 				"@keyword.directive.define",
-
-				-- macro identifiers
-				"@constant.macro",
-				"@function.macro",
 			}) do
 				vim.api.nvim_set_hl(0, group, {
 					fg = yellow,
 					bold = true,
+					italic = true,
 				})
 			end
 
@@ -93,10 +89,21 @@ return {
 					fg = green,
 				})
 			end
+
+			local blue = "#0000FF"
+			for _, group in ipairs({
+				"@lsp.type.enum.c",
+				"@lsp.type.class.c",
+				"@lsp.type.macro.c",
+				"@lsp.type.type.c",
+			}) do
+				vim.api.nvim_set_hl(0, group, {
+					fg = blue,
+				})
+			end
 		end,
 	},
 
-	--[[
 	{
 		"pustota-theme/pustota.nvim",
 		version = "*",
@@ -107,8 +114,27 @@ return {
 			vim.cmd.colorscheme("pustota")
 		end,
 	},
+
+	{
+		"oxidescheme/nvim",
+		name = "oxide",
+		lazy = false,
+		priority = 1000,
+		config = function()
+			require("oxide").setup()
+			vim.cmd.colorscheme("oxide")
+		end,
+	},
     ]]
 	--
+
+	{
+		"blazkowolf/gruber-darker.nvim",
+		priority = 1000,
+		config = function()
+			vim.cmd.colorscheme("gruber-darker")
+		end,
+	},
 
 	{
 		"xiyaowong/transparent.nvim",
