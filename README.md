@@ -6,25 +6,29 @@ This config has everything for your basic NeoVim development workflow. It's fast
 .
 ├── init.lua
 ├── lazy-lock.json
-└── lua
-    ├── config
-    │   ├── lazy.lua
-    │   ├── lualine.lua
-    │   ├── mason.lua
-    │   └── treesitter.lua
-    └── plugins
-        ├── blinkcmp.lua
-        ├── coding.lua
-        ├── conform.lua
-        ├── cord.lua
-        ├── gitsigns.lua
-        ├── lualine.lua
-        ├── mason.lua
-        ├── oil.lua
-        ├── snacks.lua
-        ├── telescope.lua
-        ├── theme.lua
-        └── treesitter.lua
+├── lua
+│   ├── config
+│   │   ├── lazy.lua
+│   │   ├── lualine.lua
+│   │   ├── mason.lua
+│   │   ├── oil.lua
+│   │   └── treesitter.lua
+│   └── plugins
+│       ├── blinkcmp.lua
+│       ├── coding.lua
+│       ├── conform.lua
+│       ├── cord.lua
+│       ├── gitsigns.lua
+│       ├── lualine.lua
+│       ├── markdown.lua
+│       ├── mason.lua
+│       ├── oil.lua
+│       ├── smear.lua
+│       ├── snacks.lua
+│       ├── telescope.lua
+│       ├── theme.lua
+│       └── treesitter.lua
+└── README.md
 ```
 
 ## Feature
@@ -45,8 +49,8 @@ Features added in this config are:
 - Discord rich presence - cord
 - Customizable statusline - lualine
 - Image rendering - snacks
-- Gruber-darker colorscheme - catppuccin, gruber-darker
-- italics (no ligatures)
+- Markdown rendering - render-markdown
+- Colorscheme picker - themery
 - Transparent background
 - Smear cursor
 
@@ -74,6 +78,11 @@ Help tags: <Leader>fh
 ```
 Toggle oil file explorer: -
 ```
+### Themery
+```
+Theme selector: <Leader>th
+```
+
 
 ## Maintenance
 This configuration serves as basic Neovim setup managed by Lazy. 
