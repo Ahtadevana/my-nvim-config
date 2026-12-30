@@ -7,37 +7,24 @@ return {
 		config = function()
 			require("themery").setup({
 				themes = {
-					"gruber-darker",
 					"catppuccin",
 					"habamax",
-					"industry",
-					"koehler",
-					"lunaperche",
 					"minischeme",
-					"minicyan",
-					"minispring",
-					"minisummer",
-					"miniblue",
-					"miniautumn",
-					"desert",
-					"elflord",
-					"evening",
-					"blue",
-					"darkblue",
-					"default",
+					"gruber-darker",
+					"tokyonight",
+					"tokyonight-day",
+					"tokyonight-night",
+					"tokyonight-storm",
+					"tokyonight-moon",
 				},
 				livePreview = true,
 			})
 		end,
 	},
 
-	{
-		"blazkowolf/gruber-darker.nvim",
-		priority = 1000,
-		config = function()
-			vim.cmd.colorscheme("gruber-darker")
-		end,
-	},
+	{ "blazkowolf/gruber-darker.nvim" },
+
+	{ "folke/tokyonight.nvim" },
 
 	{
 		"xiyaowong/transparent.nvim",

@@ -1,5 +1,6 @@
 return {
 	"vyfor/cord.nvim",
+
 	---@type CordConfig
 	opts = {
 		enabled = true,
@@ -10,9 +11,9 @@ return {
 			icon = nil,
 		},
 		display = {
-			theme = "catppuccin",
+			theme = "classic",
 			flavor = "dark",
-			view = "full",
+			view = "asset",
 			swap_fields = false,
 			swap_icons = false,
 		},
@@ -119,7 +120,7 @@ return {
 			discord = {
 				pipe_paths = nil,
 				reconnect = {
-					enabled = false,
+					enabled = true,
 					interval = 5000,
 					initial = true,
 				},
